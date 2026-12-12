@@ -14,7 +14,7 @@ catalog:
   turbo: 2.11.13
   typescript: 7.0.2
   vite: 8.4.1
-  vitest: &vitest_ver 5.1.0
+  vitest: &vitest_ver 5.1.2
   vitest-browser-react: 2.3.0
   '@biomejs/biome': 2.6.10
   '@fast-check/vitest': 0.6.1
